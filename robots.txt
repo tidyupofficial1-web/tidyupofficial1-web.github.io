@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://tidyupofficial1-web.github.io/eatmefirst-site/sitemap-pubblica.xml
